@@ -1,0 +1,11 @@
+# Privacy first: keep money and personal files out of git
+02-Finance/
+*account*
+*password*
+*.key
+.env
+
+# OS / editor noise
+Thumbs.db
+.DS_Store
+*.tmp
